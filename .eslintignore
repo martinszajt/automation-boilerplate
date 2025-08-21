@@ -1,0 +1,2 @@
+#we should add here wich paths we do not want linter to check
+playwright-report/

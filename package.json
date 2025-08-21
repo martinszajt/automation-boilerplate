@@ -1,0 +1,38 @@
+{
+  "name": "mszajt-playwright-framework",
+  "version": "1.0.0",
+  "description": "E2E testing framework for UI, with API support",
+  "main": "playwright.config.js",
+  "scripts": {
+    "postinstall": "npx basetag link",
+    "build": "npm run test -- --project=build",
+    "test": "npx playwright test",
+    "test:update-snamszajtots": "npx playwright test --update-snamszajtots",
+    "test:debug": "npx playwright test --debug",
+    "test:headed": "npx playwright test --headed",
+    "allure:generate": "npx allure generate",
+    "local:reporter": "npx playwright show-report",
+    "traceviewer": "npx playwright show-trace",
+    "lint": "eslint ./",
+    "lint:fix": "eslint --fix ./"
+  },
+  "repository": {
+    "type": "git"
+  },
+  "keywords": [],
+  "author": "mszajt",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@playwright/test": "1.34.3",
+    "allure-commandline": "^2.17.2",
+    "allure-playwright": "^2.0.0-beta.16",
+    "basetag": "^2.0.1",
+    "eslint-plugin-import": "^2.27.5",
+    "eslint-plugin-no-only-tests": "^2.6.0",
+    "eslint-plugin-playwright": "^0.12.0",
+    "playwright-slack-report": "^1.0.12"
+  },
+  "dependencies": {
+    "eslint": "^8.14.0"
+  }
+}
